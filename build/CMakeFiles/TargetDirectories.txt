@@ -1,0 +1,3 @@
+C:/Users/Omar Mohammed/OneDrive - Innovation University/Nexus App Project/Nexus/build/CMakeFiles/Nexus.dir
+C:/Users/Omar Mohammed/OneDrive - Innovation University/Nexus App Project/Nexus/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Omar Mohammed/OneDrive - Innovation University/Nexus App Project/Nexus/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Omar Mohammed\OneDrive - Innovation University\Nexus App Project\Nexus\build\CMakeFiles\8a7938d088b9d6522f91ac534fe118f6\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{139E5C6C-F0CC-3320-B9E3-E0DE1D3C999B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
